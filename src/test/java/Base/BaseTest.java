@@ -45,7 +45,8 @@ public class BaseTest {
             ChromeOptions chromeOptions = new ChromeOptions();
             if (inCI) {
 
-                chromeOptions.addArguments("--headless=new", "--no-sandbox", "--disable-dev-shm-usage");
+//                chromeOptions.addArguments("--headless=new", "--no-sandbox", "--disable-dev-shm-usage");
+                chromeOptions.addArguments("--headless=new", "--no-sandbox", "--disable-dev-shm-usage", "--disable-gpu", "--remote-allow-origins=*", "--window-size=1920,1080");
             }
             driver = new ChromeDriver(chromeOptions);
         }
